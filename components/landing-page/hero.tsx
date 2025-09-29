@@ -13,8 +13,7 @@ export default function Hero() {
             Partner
           </h1>
           <p className="my-6 text-sm md:text-base max-w-md text-gray-700 dark:text-gray-300">
-            We build high-quality, scalable platforms—client portals, marketplaces, AI automations, and SaaS—using the
-            best tools for the job, no shortcuts.
+            We specialize in Denial Management solutions to maximize your reimbursements and minimize revenue loss
           </p>
           <div className="flex flex-wrap items-center gap-4">
             <ContactFormButton />
