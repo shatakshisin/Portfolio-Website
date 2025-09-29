@@ -81,6 +81,19 @@ export default function Header() {
                 <div className="h-12 w-[200px]" />
               )}
             </Link>
+            
+            <div className="flex items-center space-x-4">
+              {/* Desktop Navigation */}
+              <nav className="hidden md:block">
+                <ul className="flex space-x-6">
+                  <li className="hidden md:block">
+                    <NavDropdown
+                      trigger="Resources"
+                      items={resourcesDropdownData}
+                      columns={2}
+                      className={pathname.startsWith("/resources") ? "text-[#7A7FEE] dark:text-[#7A7FEE]" : ""}
+                    />
+                  </li>
 
             
                   <li>
