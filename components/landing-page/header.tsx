@@ -82,7 +82,7 @@ export default function Header() {
               )}
             </Link>
             
-            <! --- <div className="flex items-center space-x-4">
+             <div className="flex items-center space-x-4">
               {/* Desktop Navigation */}
               <nav className="hidden md:block">
                 <ul className="flex space-x-6">
@@ -93,7 +93,7 @@ export default function Header() {
                       columns={2}
                       className={pathname.startsWith("/resources") ? "text-[#7A7FEE] dark:text-[#7A7FEE]" : ""}
                     />
-                  </li> --- !>
+                  </li>
 
             
                   <li>
